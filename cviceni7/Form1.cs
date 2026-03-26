@@ -19,8 +19,8 @@ namespace cviceni7
         public void button1_Click(object sender, EventArgs e)
         {
 
-         
 
+            //Validace pro Typ (Povinne )
             string type = "";
 
             if (radioButton1.Checked == true)

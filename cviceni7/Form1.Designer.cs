@@ -39,11 +39,13 @@
             label4 = new Label();
             label5 = new Label();
             label6 = new Label();
+            label1 = new Label();
             ((System.ComponentModel.ISupportInitialize)numericUpDown1).BeginInit();
             SuspendLayout();
             // 
             // button1
             // 
+            button1.Font = new Font("Segoe UI", 12F);
             button1.Location = new Point(429, 26);
             button1.Name = "button1";
             button1.Size = new Size(133, 54);
@@ -143,11 +145,22 @@
             label6.TabIndex = 15;
             label6.Text = "Typ";
             // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 238);
+            label1.Location = new Point(2, 0);
+            label1.Name = "label1";
+            label1.Size = new Size(134, 25);
+            label1.TabIndex = 16;
+            label1.Text = "PRG2_cviceni7";
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(label1);
             Controls.Add(label6);
             Controls.Add(label5);
             Controls.Add(label4);
@@ -179,5 +192,6 @@
         private Label label4;
         private Label label5;
         private Label label6;
+        private Label label1;
     }
 }
